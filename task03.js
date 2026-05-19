@@ -233,7 +233,7 @@ switch (weather) {
 
 // 19. User Profile Object
 let user = {
-    name: "Abids",
+    name: "abids",
     age: 20,
     city: "Hyderabad"
 };
